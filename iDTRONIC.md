@@ -1,1 +1,0 @@
-RFID Chip Reader/Scanner, Technology Uses by iDTRONIC. A leading manufacturer on the AutoID market, develops, manufactures and sells high-end RFID products. https://www.en.idtronic-rfid.com
